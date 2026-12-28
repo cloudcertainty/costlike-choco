@@ -1,11 +1,11 @@
 ﻿$ErrorActionPreference = 'Stop'
 
-$version = '0.11.2'
+$version = '0.12.0'
 
 $url64         = "https://costlike.com/api/download/v$version/CostLike-$version-x64-setup.exe"
-$checksum64    = '04fa490b8a00e91fad11eb80edc20ae58fb0febef333961a2ee355bed4e4a80e'
+$checksum64    = '7a40ca49f8f3b65ad31ccfdd9c2c28a69b46712cd57b58e4a9cedf2773dd5eb0'
 $urlArm64      = "https://costlike.com/api/download/v$version/CostLike-$version-arm64-setup.exe"
-$checksumArm64 = '1243a195b84a0382804671f7ca08013d02822c2f877f0b6efeb9be118dd32cef'
+$checksumArm64 = 'ab1a96649da9807dd3b34af7dd04d7e8f15dd7855d9f00235e8da2eab1ed7953'
 
 # The x64 and ARM64 builds are separate (the main process is compiled to CPU-specific
 # bytecode). Read the machine-level value: an emulated x64 shell on ARM64 reports AMD64
