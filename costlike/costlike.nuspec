@@ -45,9 +45,10 @@ choco install costlike --params "'/CurrentUser'"
 
 ## Notes
 
-* The installer is downloaded from costlike.com at install time and verified
-  with pinned SHA256 checksums, which are also published with each release in
-  SHA256SUMS.txt on costlike.com.
+* The installer is downloaded from CostLike's releases on GitHub
+  (https://github.com/cloudcertainty/costlike-app-download) at install time
+  and verified with pinned SHA256 checksums, which are also published with
+  each release in SHA256SUMS.txt.
 * ARM64 Windows gets the native ARM64 build; every other 64-bit Windows gets
   the x64 build. There is no 32-bit build.
 * Uninstalling leaves your local database and settings in place, because the

@@ -2,9 +2,9 @@
 
 $version = '0.12.0'
 
-$url64         = "https://costlike.com/api/download/v$version/CostLike-$version-x64-setup.exe"
+$url64         = "https://github.com/cloudcertainty/costlike-app-download/releases/download/v$version/CostLike-$version-x64-setup.exe"
 $checksum64    = '7a40ca49f8f3b65ad31ccfdd9c2c28a69b46712cd57b58e4a9cedf2773dd5eb0'
-$urlArm64      = "https://costlike.com/api/download/v$version/CostLike-$version-arm64-setup.exe"
+$urlArm64      = "https://github.com/cloudcertainty/costlike-app-download/releases/download/v$version/CostLike-$version-arm64-setup.exe"
 $checksumArm64 = 'ab1a96649da9807dd3b34af7dd04d7e8f15dd7855d9f00235e8da2eab1ed7953'
 
 # The x64 and ARM64 builds are separate (the main process is compiled to CPU-specific
