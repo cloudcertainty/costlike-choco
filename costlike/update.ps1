@@ -7,7 +7,7 @@ Import-Module Chocolatey-AU
 
 # The website's update manifest: the release marked latest, never a draft or a pre-release.
 $manifest = 'https://costlike.com/api/updates.json'
-$download = 'https://costlike.com/api/download'
+$download = 'https://github.com/cloudcertainty/costlike-app-download/releases/download'
 
 function global:au_SearchReplace {
     @{
@@ -21,7 +21,7 @@ function global:au_SearchReplace {
 
 # The hashes come from the release's own SHA256SUMS.txt. Before they are pinned, both
 # installers are downloaded and hashed here, so a checksum file that disagrees with what
-# the site actually serves fails the update instead of shipping a package that cannot
+# is actually served fails the update instead of shipping a package that cannot
 # install.
 function global:au_BeforeUpdate ($Package) {
     foreach ($arch in @(@{ Url = $Latest.URL64; Sum = $Latest.Checksum64 }, @{ Url = $Latest.URLArm64; Sum = $Latest.ChecksumArm64 })) {

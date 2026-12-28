@@ -26,22 +26,21 @@ ARM64 Windows gets the native ARM64 build; other 64-bit Windows gets x64.
 
 ## Where versions come from
 
-The app repository is private, so nothing here talks to GitHub releases.
-Everything comes from the public download proxy on costlike.com:
+The version comes from costlike.com, and the files from the public repository that holds
+the releases, [costlike-app-download](https://github.com/cloudcertainty/costlike-app-download):
 
 | URL | Used for |
 |---|---|
 | `https://costlike.com/api/updates.json` | `latest.version` - the release marked latest (never a draft or pre-release) |
-| `https://costlike.com/api/download/v<ver>/SHA256SUMS.txt` | the pinned SHA256 of each installer |
-| `https://costlike.com/api/download/v<ver>/CostLike-<ver>-x64-setup.exe` | x64 installer, downloaded at install time |
-| `https://costlike.com/api/download/v<ver>/CostLike-<ver>-arm64-setup.exe` | ARM64 installer |
+| `https://github.com/cloudcertainty/costlike-app-download/releases/download/v<ver>/SHA256SUMS.txt` | the pinned SHA256 of each installer |
+| `https://github.com/cloudcertainty/costlike-app-download/releases/download/v<ver>/CostLike-<ver>-x64-setup.exe` | x64 installer, downloaded at install time |
+| `https://github.com/cloudcertainty/costlike-app-download/releases/download/v<ver>/CostLike-<ver>-arm64-setup.exe` | ARM64 installer |
 
-The versioned URLs stream the file directly (no redirect) and must keep
+The versioned URLs must keep
 working for as long as the package version is on the feed - so a release
 that has been pushed to Chocolatey must never be set back to draft or deleted.
 
-A release promoted in the app repo can take up to an hour to show up in
-`updates.json` (the proxy caches the release list). The daily run picks it up
+A promoted release shows up in `updates.json` within about ten minutes. The daily run picks it up
 the next morning; run the workflow by hand to publish sooner.
 
 ### What ends up in git
@@ -99,7 +98,7 @@ workflow to re-push.
 ## Notes
 
 - The package does **not** embed the installer; it downloads the signed
-  installer from costlike.com at install time and verifies it with the pinned
+  installer from CostLike's releases on GitHub at install time and verifies it with the pinned
   SHA256 checksums.
 - Uninstalling leaves the local database and settings in place.
 - CostLike is proprietary software, licensed under its End User Licence
