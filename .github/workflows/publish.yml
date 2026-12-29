@@ -110,11 +110,3 @@ jobs:
 
           choco apikey add --source=https://push.chocolatey.org/ --api-key="$env:CHOCO_API_KEY" --confirm
           choco push $nupkg --source=https://push.chocolatey.org/
-
-      - name: Upload nupkg artifact
-        if: always()
-        uses: actions/upload-artifact@v4
-        with:
-          name: costlike-nupkg
-          path: costlike/*.nupkg
-          if-no-files-found: ignore

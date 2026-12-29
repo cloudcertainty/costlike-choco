@@ -51,7 +51,6 @@ Each published version leaves behind:
 
 - A commit: `costlike: bump to <version>`
 - An annotated tag: `v<version>`
-- A workflow run with `costlike.<version>.nupkg` attached as an artifact.
 
 ## Setup
 
