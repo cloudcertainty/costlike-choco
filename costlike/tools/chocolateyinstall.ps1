@@ -1,11 +1,11 @@
 ﻿$ErrorActionPreference = 'Stop'
 
-$version = '0.12.0'
+$version = '0.13.0'
 
 $url64         = "https://github.com/cloudcertainty/costlike-app-download/releases/download/v$version/CostLike-$version-x64-setup.exe"
-$checksum64    = '7a40ca49f8f3b65ad31ccfdd9c2c28a69b46712cd57b58e4a9cedf2773dd5eb0'
+$checksum64    = 'c9ef9f616573e40d704d5ac48dfd73b7c98529b99fa069cbd10ad8ab7221e834'
 $urlArm64      = "https://github.com/cloudcertainty/costlike-app-download/releases/download/v$version/CostLike-$version-arm64-setup.exe"
-$checksumArm64 = 'ab1a96649da9807dd3b34af7dd04d7e8f15dd7855d9f00235e8da2eab1ed7953'
+$checksumArm64 = '51054874e23c570f4aa7b54cf1fb980ccc37b230afd6a0b79005efcb2e5a9e25'
 
 # The x64 and ARM64 builds are separate (the main process is compiled to CPU-specific
 # bytecode). Read the machine-level value: an emulated x64 shell on ARM64 reports AMD64
