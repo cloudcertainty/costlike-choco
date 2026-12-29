@@ -1,9 +1,11 @@
+<img src="icons/costlike.png" alt="CostLike logo" width="96">
+
 # costlike-choco
 
 [Chocolatey](https://community.chocolatey.org/) package for
 [CostLike](https://costlike.com) - a desktop app for cloud cost management
-across AWS, Azure, Google Cloud, Hetzner Cloud and GitHub, with a local cache
-and a built-in MCP server.
+across AWS, Azure, Google Cloud, Hetzner Cloud, GitHub, OpenAI and Anthropic,
+with a local cache and a built-in MCP server.
 
 The package sources live in [`costlike/`](./costlike); releases are produced
 and pushed to the Chocolatey community feed by the

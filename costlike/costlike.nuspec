@@ -13,19 +13,22 @@
     <licenseUrl>https://costlike.com/terms/</licenseUrl>
     <requireLicenseAcceptance>false</requireLicenseAcceptance>
     <docsUrl>https://docs.costlike.com/</docsUrl>
-    <tags>costlike cloud cost finops aws azure gcp hetzner github cost-explorer mcp desktop</tags>
+    <tags>costlike cloud cost finops aws azure gcp hetzner github openai anthropic cost-explorer mcp desktop</tags>
     <summary>CostLike - your whole infrastructure bill, in one window.</summary>
     <description><![CDATA[
 CostLike is a desktop app for cloud cost management across AWS, Azure,
-Google Cloud, Hetzner Cloud and GitHub. Every account, every service, one
-window - and your cost data never leaves your machine.
+Google Cloud, Hetzner Cloud, GitHub, OpenAI and Anthropic. Every account and
+every service in one window, and your cost data never reaches our servers.
 
 * **Cost Explorer** reports against any set of accounts, with grouping,
   filters, small multiples and drill-down. Every chart is also a table and
   a CSV.
 * **A local cache**, so the same question is never paid for twice:
   re-slicing a report you already ran is free.
-* **Govern** - budgets, anomalies, forecasts and local alert rules.
+* **Govern** - budgets, anomalies and forecasts, with alerts on your desktop or
+  in Slack, Teams or email.
+* **Save** - unused AWS resources, and savings advice from AWS, Azure and
+  Google Cloud.
 * **Allocate** - tag coverage, virtual tags, cost categories and unit
   economics.
 * **Built-in MCP server** for Claude Desktop and other MCP clients, bound to
